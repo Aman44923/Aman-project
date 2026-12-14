@@ -1,0 +1,56 @@
+/* .card :hover{
+    transform: scale(1.2);
+background-color: beige;
+font-size :x-large
+}
+#container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+
+/*combinator selector*/
+/* #container > div  {
+    background-color: aquamarine;
+    color : white;
+}
+#container > div > div > button  :first-child{
+    background-color: orange; */
+    /* color : white;
+}
+/* child selector*/
+/* #table > tbody > tr  :nth-child(even){
+    background-color: orange;
+    color : white; */
+  header{
+    background-color: black;
+  }
+
+  header > img{
+    width: 50px;
+    height: 50px;
+  }
+  body{
+    background-color: #191919;
+  }
+
+
+  #container > div{
+ width: 200px;
+ border: 1px solid lightgrey;
+ color: white;
+ text-align: center;
+  }
+  
+  #container > div > img{
+    width: 100%;
+  }
+  #container > div > div{
+    background-color: white;
+  }
+  .btn-container{
+    background-color: blue;
+  }

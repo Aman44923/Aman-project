@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 20px;
+    /* 1rem = 20px */
+}
+#container{
+background-color: lightblue;
+width:100vw;
+height: 100vh;
+font-size: 2em;
+}
+#box1{
+    width:50%;
+    background-color: lightgreen;  
+    font-size: 2em; 
+}
+#inner-div{
+    width: 50%;
+    background-color: lightcoral;
+    font-size: 2em;
+}

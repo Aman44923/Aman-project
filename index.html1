@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>lorum ipsum
+    </p>
+<h1>heading 1</h1>
+<h2>heading 2</h2>
+<h4>heading 4</h4>
+<input type="text" name="name" id="name" placeholder="seach!!"> <!--self attribute -->
+
+<!-- List items in the page  -->
+ <!-- unordered list -->
+  <ul>
+    <li>jaipur</li>
+    <li>delhi</li>
+    <li>mumbai</li>
+  </ul>
+  <!-- ordered list -->
+   <ol>
+
+    <li>indore</li>
+    <li>lucknow</li>
+    <li>mysore</li>
+   </ol>
+   <br/>  <!-- break tag -->
+   <!-- typography --> 
+   <p>
+   <b><i>  lorem<i></i></b>  ipsum<u>dolor</u> <small>amtconsectetur</small> amtconsectetur adipisicing elit. Esse quidem officia harum expedita quas, omnis velit voluptate eligendi aspernatur vel fuga labore minus, ipsa nam exercitationem architecto iste ipsum dicta? ipsum dolor sit amet, consectetur adipisicing elit. Sapiente, dicta. Laudantium, aliquid alias numquam tenetur deserunt eius, sunt consectetur asperiores sed iste, dolores vero quaerat modi porro quas laborum esse?
+   Quod iste ullam, aliquid commodi, mollitia officiis ipsam provident sint voluptas eos consectetur cumque delectus pariatur. Quibusdam aspernatur quaerat ad sapiente architecto quas nostrum tempore corrupti totam velit, libero at?
+   Vitae ut, iusto quod doloremque nisi quam <strong>eveniet</strong> iure reprehenderit sed deserunt ipsa expedita asperiores laborum, dolores tenetur alias odio dolore voluptates cum nihil esse veritatis quibusdam. Nisi, autem!
+   Esse, laborum. Molestias perferendis reiciendis rem, sunt alias aperiam vitae, illum vel similique ea et repellendus nesciunt dolor magnam assumenda quasi eaque quia minima delectus expedita amet porro laborum? Dignissimos!
+   Dicta, aliquid ab corporis error quo placeat fugit iure ipsam, minus accusantium quam nulla vel deleniti repellat eius officiis provident dolores rem aperiam? Suscipit quas quia, culpa atque deserunt obcaecati.
+   Facere veniam est illo unde distinctio quas, minima officiis voluptas nobis cum reprehenderit blanditiis, suscipit velit officia possimus, voluptatem voluptatum corrupti sed? Nemo tempore omnis ducimus. Recusandae amet quibusdam laboriosam.
+   Esse, hic deserunt quo pariatur doloribus necessitatibus suscipit est non perspiciatis rerum quia, reiciendis id officia natus iste sit architecto odio velit eos cum ea, et ut? Harum, libero. Nobis?
+   Aut pariatur, id tenetur, aspernatur amet officiis soluta odio quidem repellat consequuntur sequi accusantium tempore deleniti iusto laboriosam cupiditate architecto magnam quam quos placeat quo! Quaerat quis officia laborum magni.
+   Molestiae voluptatum eos fugiat ducimus quasi, eveniet sit accusantium soluta exercitationem ad impedit ipsam perspiciatis magnam nesciunt consequuntur in minima itaque et. Quisquam, explicabo maxime eligendi pariatur ab illum asperiores.
+   Qui, maxime. Velit, aut minima porro ex repudiandae laborum sapiente reiciendis, quisquam omnis perferendis labore dolor rerum deserunt voluptates molestiae voluptatum quia. Tempore labore eligendi perspiciatis! Possimus harum amet itaque.
+  H <sub>2</sub>0 
+ <b>     x<sup>2</sup> </b>
+</p>
+<p>keyboard character ; <kbd>Ctrl</kbd></p>  
+<p>
+ Example:
+ <code
+>  import axios from axaios <br/>
+axios .get("url")
+ </code>
+</p>
+<!-- emmet for ul and li items  -->
+ <ul>
+    <li>delhi </li>
+    <li> bangal</li>
+    <li>bihar</li>
+ </ul>
+<p  id="player" style="color:blue; font-size:20px;">Virat kohli</p>
+<p></p> <!-- p+h paragraph ke baad heading -->
+
+<br/> <!-- break tag -->
+<!--card about my self  div ; 100%  jitna bada screen utna bada container-->
+<!--div - block kevel elment !!-->   
+<div style="border:1px solid black; width: 400px; height: 400px; text-align:center; background: blue;">
+    <div style="border-radius: 50%; background-color: white;
+">
+
+    <img src="https://img.freepik.com/premium-vector/male-face-avatar-icon-set-flat-design-social-media-profiles_1281173-3806.jpg?w=2000" alt="sea beach" width="400px" height="400px">
+
+    <h3>Aman raj singh</h3>
+    <p>i am a cse student ,i am in <span style="color: white; background-color: black;">2nd H <sub>2</sub>0 </span>  year</p>
+    <div style="display:flex; justify-content:space-around; width: 100px; margin:auto;">
+        <a href="https://www.facebook.com/amanraj.singh.395" target="_blank">facebook</a>
+        <a href="https://www.instagram.com/amanraj_singh_/" target="_blank">instagram</a>
+    <button>hire me </button>
+    <!-- div ke andrr div-->
+</div>
+<!-- width : 100%-->
+ <div > block level element </div>
+ <p> block level element </p>
+ <dl>
+    <dt>HTML</dt>
+    <dd>HyperText Markup Language
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets</dd>
+    </dd>
+ </dl>
+
+ <!-- table tag in HTML -->  
+ <table >
+  
+    <caption>Cources data</caption>
+    <thead>
+        
+        <tr>
+            <th>course id</th>
+            <th>Course name</th>
+            <th>mentor</th>    
+
+        </tr>
+        <tr>
+            <tbody>
+            <td>1</td>
+            <td>FSD</td>
+            <td rowspan="2">Satyam</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>DS</td>
+            
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>SEO</td>
+            <td>vivek</td>
+        </tr>
+        <tr> <td colspan="3">Net profit: $10,000    </td></tr>
+        </tbody>
+        <tfoot>
+            <p>copyright preserved</p>
+        </tfoot>
+ </table>
+
+ <!-- form tag in HTML -->  
+  <!--LOGIN FORM  -->
+  <form>
+  <label> Username:</label>
+  <input type="text" name="username" id="username" placeholder="enter username"><br/>
+    <label> Password:</label>
+    <input type="password" name="password" id="password" placeholder="enter password"><br/>
+    <button type="submit">Login</button>    
+    <input type="color" value="blue">
+    <input type="date" value="2024-06-06">  
+    <input type = "file" accept=".jpg, .png, .jpeg">
+    <label> Remember me:</label>
+    <input type="checkbox" name="remember" id="remember">
+    <!--FUTURE Discussion of name -->
+    <label> male</label><br/>
+    <input type="radio" name="gender" id="male">
+    <label> female</label>
+    <input type="radio" name="gender" id="female">   
+    <select autocorrect="on" name="cities" id="cities"  >
+        <option>select the cities </option>
+        <option>lucknow</option>
+        <option>delhi</option>
+        <option>chennai</option>   
+  </form> br/> <!-- break tag -->   
+
+  <!-- media tags-->
+<img
+ src="https://tse2.mm.bing.net/th/id/OIP.7yIuymQlym0IktdjcfRfGgHaKa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" 
+ alt="logo" 
+  />
+</body>
+</html>
