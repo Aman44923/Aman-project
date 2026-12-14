@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+}
+#container{
+    width: 200px;   
+    height: 200px;
+    background-color:orange;
+    color:white;
+    position: relative;
+    animation-name: move;
+    animation-duration: 4s;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+}
+#container:hover{
+    transform: scale(1.5);
+}
+@keyframes move{
+    0%{
+        background-color:black;
+        left:0px;
+        top:0px;
+        
+    }
+    50%{
+        background-color:blue;
+        left:0px;
+        top :200px;
+    }
+    75%{
+        background-color:green;
+        left:200px;
+        top:200px;
+    }
+    100%{
+        background-color:red;
+        left:0px;
+        top:0px;
+    }
+}
